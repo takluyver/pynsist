@@ -36,6 +36,12 @@ test = [
     "responses",
 ]
 
+dev = [
+    "ruff",
+    "pytest",
+    "pytest-cov",
+]
+
 [project.scripts]
 pynsist = "nsist:main"
 

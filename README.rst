@@ -5,7 +5,7 @@ people who don't have Python installed.
 For more information, see `the documentation <https://pynsist.readthedocs.io/en/latest/>`_
 and `the examples <https://github.com/takluyver/pynsist/tree/master/examples>`_.
 
-Pynsist 2.7 requires Python 3.6 or above.
+Pynsist 2.8 requires Python 3.8 or above.
 You can use `Pynsist 2.6 <http://pynsist.readthedocs.io/en/2.6/>`_ on Python 3.5,
 and `Pynsist 1.x <http://pynsist.readthedocs.io/en/1.12/>`_ on Python 2.7 and
 Python 3.3 or above, but these versions won't get further updates.
