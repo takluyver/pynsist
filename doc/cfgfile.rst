@@ -171,8 +171,8 @@ Python section
 
 .. describe:: version
 
-  The Python version to download and bundle with your application, e.g. ``3.6.3``.
-  Python 3.5 or later are supported. For older versions of Python, use Pynsist
+  The Python version to download and bundle with your application, e.g. ``3.11.9``.
+  Python 3.8 or later are supported. For older versions of Python, use Pynsist
   1.x.
 
 .. describe:: bitness (optional)
